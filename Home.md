@@ -1,0 +1,1 @@
+The Executer bot is a custom made discord bot with a chaotic variety of functions
